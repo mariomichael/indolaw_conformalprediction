@@ -1,0 +1,19 @@
+[archive]
+reference_intervals = "19_November_2026_bimb13nov/results/cp_predictions.npz"
+reference_metrics = "19_November_2026_bimb13nov/results/cp_metrics.csv"
+model_panel = "13_november_2026_comparison_finale/results"
+budget_summary = "summary_until_23_nov/results_table.csv"
+outer_labels = "29_oktober_2026_full/preds"
+outer_splits = "29_oktober_2026_full/split"
+charge_labels = "2_november_2026/data/labels.csv"
+article_labels = "3_November_2026/data/article_labels.csv"
+cascade = "9_des_gpt/data"
+stage_probabilities = "ringkasan_until_16nov2026/experiments/phase1_cascade/results"
+article_probabilities = "4_November_2026/results"
+
+[analysis]
+seeds = [42, 43, 44]
+levels = [0.50, 0.80, 0.85, 0.90, 0.95, 0.99]
+bootstrap_replicates = 2000
+bootstrap_seed = 20261124
+group_screens = [20, 30, 40]

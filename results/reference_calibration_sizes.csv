@@ -1,0 +1,13 @@
+seed,group,n_predicted_cal,n_recorded_cal
+42,sangat_ringan,224,250
+42,ringan,329,271
+42,sedang,312,253
+42,berat,252,343
+43,sangat_ringan,228,250
+43,ringan,318,271
+43,sedang,299,253
+43,berat,272,343
+44,sangat_ringan,224,250
+44,ringan,326,271
+44,sedang,295,253
+44,berat,272,343

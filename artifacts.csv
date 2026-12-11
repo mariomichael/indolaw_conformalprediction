@@ -1,0 +1,35 @@
+Thesis item,Generator,Output relative to --out,Idea
+Table 4.1,scripts/tables/point.py,thesis/tables/tab_point_error.tex,Point errors and the upper error tail
+Table 4.2,scripts/tables/render.py,thesis/tables/tab_cp_headline.tex,Coverage, width and scores for the same point estimates
+Table 4.3,scripts/tables/render.py,thesis/tables/tab_rq2_rank.tex,Mean ranks, wins and interval comparisons
+Table 4.4,scripts/tables/render.py,thesis/tables/tab_cascade_compare.tex,Direct and staged coverage, width, score and point error
+Table 4.5,scripts/tables/render.py,thesis/tables/tab_cascade_sets_compare.tex,Joint coverage and width as label uncertainty propagates
+Table 4.6,scripts/tables/render.py,thesis/tables/tab_cascade_stage.tex,Early label accuracy, set size and fitting support
+Table 4.7,scripts/tables/render.py,thesis/tables/tab_cascade_examples.tex,Four anonymous examples with different L2 errors
+Table 4.8,scripts/tables/render.py,thesis/tables/tab_ch4_hypotheses.tex,Evidence and verdict for each staged hypothesis
+Figure 4.1,scripts/figures/point.py,visualization/fig01_point_error.pdf,The fraction of cases above each absolute error threshold
+Figure 4.2,scripts/figures/render.py,visualization/fig02_coverage_vs_nominal.pdf,Coverage changes as the nominal target increases
+Figure 4.3,scripts/figures/render.py,visualization/fig03_width_wis.pdf,Width and six-level WIS are distinct comparisons
+Figure 4.4,scripts/figures/render.py,visualization/fig_round2_miss_direction.pdf,Which interval endpoint misses each recorded group
+Figure 4.5,scripts/figures/render.py,visualization/fig09_cascade_point.pdf,Split ranges and means of MAE and RMSE
+Figure 4.6,scripts/figures/render.py,visualization/fig10_cascade_mscn.pdf,Coverage and width vary together across splits
+Figure 4.7,scripts/figures/render.py,visualization/fig11_cascade_stage.pdf,Top labels, set coverage and the number of candidate labels
+Figure 4.8,scripts/figures/render.py,visualization/fig12_cascade_joint.pdf,The width paid as joint coverage rises
+Table D.1,scripts/tables/render.py,thesis/tables/tab_appendix_rq2_full.tex,Model-specific method results behind the overall ranking
+Table D.2,scripts/tables/render.py,thesis/tables/tab_appendix_perseed.tex,Split-level direct and staged performance
+Table D.3,scripts/tables/render.py,thesis/tables/tab_appendix_stage.tex,Split-level early accuracy and fitted cell counts
+Table D.4,scripts/tables/render.py,thesis/tables/tab_levels.tex,Coverage and width at each of six targets
+Table D.5,scripts/tables/render.py,thesis/tables/tab_group_coverage.tex,Coverage, width and both directions of misses by recorded K4
+Table D.6,scripts/tables/render.py,thesis/tables/tab_budget.tex,Signed changes in both archived budget comparisons
+Table D.7,scripts/tables/render.py,thesis/tables/tab_ch4_six_points.tex,Point accuracy of the six models in the ranking panel
+Table D.8,scripts/tables/render.py,thesis/tables/tab_ch4_wilson.tex,Wilson intervals for overall 90% coverage by seed
+Table D.9,scripts/tables/render.py,thesis/tables/tab_ch4_tail.tex,Measured coverage and exact tests in two error-tail subsets
+Table D.10,scripts/tables/render.py,thesis/tables/tab_ch4_utility.tex,Shares at or below three years and coverage within that subset
+Table D.11,scripts/tables/render.py,thesis/tables/tab_ch4_paired.tex,Uncertainty for paired differences within each seed
+Table D.12,scripts/tables/render.py,thesis/tables/tab_ch4_group_screens.tex,Minimum group coverage at three support screens
+Table D.13,scripts/tables/render.py,thesis/tables/tab_ch4_group_screens_c.tex,Group sensitivity for article-conditional calibration
+Figure E.1,scripts/figures/render.py,visualization/fig04_rank_heatmap.pdf,Rank swaps across the 18 model and split combinations
+Figure E.2,scripts/figures/render.py,visualization/fig05_group_coverage.pdf,Recorded-group Wilson intervals on seed 42
+Figure E.3,scripts/figures/render.py,visualization/fig06_error_decile.pdf,Coverage through successive absolute error deciles
+Figure E.4,scripts/figures/render.py,visualization/fig07_example_intervals.pdf,Interval endpoints on two verified documents
+Figure E.5,scripts/figures/render.py,visualization/fig08_budget_sensitivity.pdf,Joint movement of observed coverage and width as budget changes

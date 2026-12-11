@@ -1,0 +1,8 @@
+model,model_label,method,n_wins
+cnn_bag,PM-CNNBAG,MSCN,2
+cnn_bag,PM-CNNBAG,NSC,1
+cnn_small,PM-CNNSMALL,MSCN,3
+ens_3way,PM-ENS3,MSCN,3
+ens_bucket,PM-ENSBUCKET,MSCN,3
+lgbm,PM-LGBM,MSCN,3
+ridge_stack,PM-RIDGE,MSCN,3

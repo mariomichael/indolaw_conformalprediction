@@ -1,0 +1,4 @@
+seed,n,changed_top_article,recorded_article_excluded,rescued_top_article,lost_top_article,unmasked_article_accuracy,masked_article_accuracy
+42,2235,4,26,2,2,0.6286353467561522,0.6286353467561522
+43,2235,1,26,0,0,0.6456375838926175,0.6456375838926175
+44,2235,4,32,1,0,0.6344519015659955,0.6348993288590604

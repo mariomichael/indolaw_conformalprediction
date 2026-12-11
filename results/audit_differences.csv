@@ -1,0 +1,272 @@
+source,key,metric,reproduced,archived,difference,status,reason
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.5",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.5",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.8",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.8",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.85",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.85",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.9",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.9",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.95",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.95",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.99",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_top1_MSCN, level=0.99",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.5",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.5",l2_coverage,0.668903803131991,0.8939597315436242,-0.22505592841163313,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.8",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.8",l2_coverage,0.668903803131991,0.8939597315436242,-0.22505592841163313,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.85",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.85",l2_coverage,0.668903803131991,0.8939597315436242,-0.22505592841163313,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.9",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.9",l2_coverage,0.668903803131991,0.8939597315436242,-0.22505592841163313,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.95",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.95",l2_coverage,0.668903803131991,0.8939597315436242,-0.22505592841163313,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.99",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=B_top1_MSCN, level=0.99",l2_coverage,0.668903803131991,0.8939597315436242,-0.22505592841163313,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.5",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.5",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.8",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.8",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.85",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.85",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.9",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.9",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.95",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.95",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.99",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=C_top1_AC, level=0.99",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=42, mode=A_union_SC, level=0.5",joint_coverage,0.2697986577181208,0.407158836689038,-0.13736017897091723,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.5",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.5",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.8",joint_coverage,0.5346756152125279,0.6514541387024608,-0.1167785234899329,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.8",l1_coverage,0.7982102908277405,0.8939597315436242,-0.09574944071588365,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.8",l2_coverage,0.7838926174496644,0.8738255033557047,-0.08993288590604032,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.85",joint_coverage,0.6299776286353468,0.6953020134228188,-0.06532438478747205,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.85",l1_coverage,0.8425055928411633,0.8939597315436242,-0.05145413870246085,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.85",l2_coverage,0.829082774049217,0.8738255033557047,-0.044742729306487705,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.95",joint_coverage,0.8572706935123042,0.7646532438478747,0.09261744966442953,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.95",l1_coverage,0.9431767337807606,0.8939597315436242,0.04921700223713643,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.95",l2_coverage,0.9472035794183444,0.8738255033557047,0.07337807606263969,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.99",joint_coverage,0.967337807606264,0.7968680089485458,0.17046979865771816,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.99",l1_coverage,0.9914988814317672,0.8939597315436242,0.09753914988814305,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.99",l2_coverage,0.9843400447427292,0.8738255033557047,0.11051454138702443,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.9666666666666668",joint_coverage,0.8908277404921701,0.7794183445190157,0.11140939597315436,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.9666666666666668",l1_coverage,0.9583892617449664,0.8939597315436242,0.06442953020134223,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=A_union_SC, level=0.9666666666666668",l2_coverage,0.9552572706935124,0.8738255033557047,0.08143176733780766,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.5",joint_coverage,0.2894854586129753,0.4241610738255033,-0.13467561521252797,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.5",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.5",l2_coverage,0.668903803131991,0.8939597315436242,-0.22505592841163313,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.8",joint_coverage,0.5574944071588367,0.6644295302013423,-0.10693512304250563,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.8",l1_coverage,0.7982102908277405,0.8939597315436242,-0.09574944071588365,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.8",l2_coverage,0.8152125279642058,0.8939597315436242,-0.07874720357941833,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.85",joint_coverage,0.6375838926174496,0.7029082774049217,-0.06532438478747205,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.85",l1_coverage,0.8425055928411633,0.8939597315436242,-0.05145413870246085,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.85",l2_coverage,0.8496644295302014,0.8939597315436242,-0.0442953020134228,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.95",joint_coverage,0.8442953020134228,0.7691275167785235,0.07516778523489931,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.95",l1_coverage,0.9431767337807606,0.8939597315436242,0.04921700223713643,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.95",l2_coverage,0.934228187919463,0.8939597315436242,0.04026845637583887,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.99",joint_coverage,0.9722595078299776,0.7941834451901566,0.178076062639821,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.99",l1_coverage,0.9914988814317672,0.8939597315436242,0.09753914988814305,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.99",l2_coverage,0.9874720357941834,0.8939597315436242,0.09351230425055923,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.9666666666666668",joint_coverage,0.8948545861297539,0.7829977628635347,0.11185682326621915,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.9666666666666668",l1_coverage,0.9583892617449664,0.8939597315436242,0.06442953020134223,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=B_union_SC, level=0.9666666666666668",l2_coverage,0.9583892617449664,0.8939597315436242,0.06442953020134223,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.5",joint_coverage,0.2666666666666666,0.4022371364653244,-0.13557046979865778,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.5",l1_coverage,0.7664429530201342,0.8939597315436242,-0.12751677852348997,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.5",l2_coverage,0.6286353467561522,0.8738255033557047,-0.24519015659955257,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.8",joint_coverage,0.5597315436241611,0.676510067114094,-0.1167785234899329,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.8",l1_coverage,0.7982102908277405,0.8939597315436242,-0.09574944071588365,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.8",l2_coverage,0.7838926174496644,0.8738255033557047,-0.08993288590604032,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.85",joint_coverage,0.6572706935123043,0.7252796420581655,-0.06800894854586126,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.85",l1_coverage,0.8425055928411633,0.8939597315436242,-0.05145413870246085,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.85",l2_coverage,0.829082774049217,0.8738255033557047,-0.044742729306487705,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.95",joint_coverage,0.8778523489932886,0.785234899328859,0.09261744966442953,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.95",l1_coverage,0.9431767337807606,0.8939597315436242,0.04921700223713643,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.95",l2_coverage,0.9472035794183444,0.8738255033557047,0.07337807606263969,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.99",joint_coverage,0.9753914988814316,0.8035794183445191,0.17181208053691255,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.99",l1_coverage,0.9914988814317672,0.8939597315436242,0.09753914988814305,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.99",l2_coverage,0.9843400447427292,0.8738255033557047,0.11051454138702443,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.9666666666666668",joint_coverage,0.905145413870246,0.7919463087248322,0.11319910514541387,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.9666666666666668",l1_coverage,0.9583892617449664,0.8939597315436242,0.06442953020134223,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=42, mode=C_union_AC, level=0.9666666666666668",l2_coverage,0.9552572706935124,0.8738255033557047,0.08143176733780766,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.5",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.5",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.8",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.8",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.85",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.85",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.9",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.9",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.95",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.95",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.99",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_top1_MSCN, level=0.99",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.5",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.5",l2_coverage,0.6447427293064877,0.8939597315436242,-0.2492170022371365,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.8",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.8",l2_coverage,0.6447427293064877,0.8939597315436242,-0.2492170022371365,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.85",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.85",l2_coverage,0.6447427293064877,0.8939597315436242,-0.2492170022371365,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.9",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.9",l2_coverage,0.6447427293064877,0.8939597315436242,-0.2492170022371365,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.95",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.95",l2_coverage,0.6447427293064877,0.8939597315436242,-0.2492170022371365,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.99",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=B_top1_MSCN, level=0.99",l2_coverage,0.6447427293064877,0.8939597315436242,-0.2492170022371365,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.5",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.5",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.8",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.8",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.85",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.85",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.9",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.9",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.95",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.95",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.99",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=C_top1_AC, level=0.99",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=43, mode=A_union_SC, level=0.5",joint_coverage,0.2809843400447427,0.4147651006711409,-0.1337807606263982,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.5",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.5",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.8",joint_coverage,0.5449664429530201,0.6447427293064877,-0.09977628635346758,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.8",l1_coverage,0.7986577181208053,0.887248322147651,-0.08859060402684571,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.8",l2_coverage,0.8,0.880089485458613,-0.08008948545861294,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.85",joint_coverage,0.6331096196868009,0.6868008948545862,-0.05369127516778527,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.85",l1_coverage,0.8402684563758389,0.887248322147651,-0.046979865771812124,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.85",l2_coverage,0.8438478747203579,0.880089485458613,-0.03624161073825505,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.95",joint_coverage,0.836241610738255,0.760178970917226,0.07606263982102901,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.95",l1_coverage,0.934228187919463,0.887248322147651,0.04697986577181201,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.95",l2_coverage,0.9395973154362416,0.880089485458613,0.0595078299776286,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.99",joint_coverage,0.960178970917226,0.7923937360178971,0.16778523489932895,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.99",l1_coverage,0.9870246085011186,0.887248322147651,0.09977628635346758,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.99",l2_coverage,0.9852348993288592,0.880089485458613,0.10514541387024623,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.9666666666666668",joint_coverage,0.8957494407158837,0.7767337807606264,0.11901565995525731,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.9666666666666668",l1_coverage,0.9659955257270694,0.887248322147651,0.07874720357941833,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=A_union_SC, level=0.9666666666666668",l2_coverage,0.9534675615212528,0.880089485458613,0.0733780760626398,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.5",joint_coverage,0.2903803131991051,0.4295302013422818,-0.1391498881431767,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.5",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.5",l2_coverage,0.6447427293064877,0.8939597315436242,-0.2492170022371365,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.8",joint_coverage,0.5369127516778524,0.6483221476510067,-0.11140939597315436,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.8",l1_coverage,0.7986577181208053,0.887248322147651,-0.08859060402684571,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.8",l2_coverage,0.7906040268456376,0.8939597315436242,-0.1033557046979866,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.85",joint_coverage,0.6201342281879194,0.6859060402684564,-0.06577181208053695,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.85",l1_coverage,0.8402684563758389,0.887248322147651,-0.046979865771812124,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.85",l2_coverage,0.8331096196868009,0.8939597315436242,-0.06085011185682332,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.95",joint_coverage,0.8425055928411633,0.7516778523489933,0.09082774049217002,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.95",l1_coverage,0.934228187919463,0.887248322147651,0.04697986577181201,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.95",l2_coverage,0.953020134228188,0.8939597315436242,0.059060402684563806,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.99",joint_coverage,0.96420581655481,0.7812080536912752,0.18299776286353475,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.99",l1_coverage,0.9870246085011186,0.887248322147651,0.09977628635346758,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.99",l2_coverage,0.9914988814317672,0.8939597315436242,0.09753914988814305,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.9666666666666668",joint_coverage,0.9046979865771811,0.7691275167785235,0.1355704697986576,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.9666666666666668",l1_coverage,0.9659955257270694,0.887248322147651,0.07874720357941833,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=B_union_SC, level=0.9666666666666668",l2_coverage,0.967337807606264,0.8939597315436242,0.0733780760626398,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.5",joint_coverage,0.2666666666666666,0.4044742729306487,-0.13780760626398209,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.5",l1_coverage,0.7664429530201342,0.887248322147651,-0.12080536912751683,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.5",l2_coverage,0.6456375838926175,0.880089485458613,-0.2344519015659955,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.8",joint_coverage,0.5677852348993289,0.6733780760626398,-0.10559284116331091,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.8",l1_coverage,0.7986577181208053,0.887248322147651,-0.08859060402684571,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.8",l2_coverage,0.8,0.880089485458613,-0.08008948545861294,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.85",joint_coverage,0.6550335570469799,0.7140939597315437,-0.059060402684563806,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.85",l1_coverage,0.8402684563758389,0.887248322147651,-0.046979865771812124,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.85",l2_coverage,0.8438478747203579,0.880089485458613,-0.03624161073825505,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.95",joint_coverage,0.8706935123042505,0.7910514541387025,0.07964205816554804,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.95",l1_coverage,0.934228187919463,0.887248322147651,0.04697986577181201,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.95",l2_coverage,0.9395973154362416,0.880089485458613,0.0595078299776286,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.99",joint_coverage,0.9727069351230424,0.8026845637583893,0.17002237136465315,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.99",l1_coverage,0.9870246085011186,0.887248322147651,0.09977628635346758,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.99",l2_coverage,0.9852348993288592,0.880089485458613,0.10514541387024623,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.9666666666666668",joint_coverage,0.916331096196868,0.7955257270693512,0.12080536912751683,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.9666666666666668",l1_coverage,0.9659955257270694,0.887248322147651,0.07874720357941833,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=43, mode=C_union_AC, level=0.9666666666666668",l2_coverage,0.9534675615212528,0.880089485458613,0.0733780760626398,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.5",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.5",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.8",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.8",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.85",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.85",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.9",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.9",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.95",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.95",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.99",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_top1_MSCN, level=0.99",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.5",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.5",l2_coverage,0.647427293064877,0.8997762863534675,-0.2523489932885905,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.8",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.8",l2_coverage,0.647427293064877,0.8997762863534675,-0.2523489932885905,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.85",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.85",l2_coverage,0.647427293064877,0.8997762863534675,-0.2523489932885905,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.9",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.9",l2_coverage,0.647427293064877,0.8997762863534675,-0.2523489932885905,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.95",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.95",l2_coverage,0.647427293064877,0.8997762863534675,-0.2523489932885905,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.99",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=B_top1_MSCN, level=0.99",l2_coverage,0.647427293064877,0.8997762863534675,-0.2523489932885905,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.5",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.5",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.8",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.8",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.85",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.85",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.9",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.9",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.95",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.95",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.99",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=C_top1_AC, level=0.99",l2_coverage,0.6348993288590604,0.901565995525727,-0.2666666666666666,corrected,Report top-label accuracy for single-label rows.
+staged intervals,"seed=44, mode=A_union_SC, level=0.5",joint_coverage,0.2604026845637583,0.4201342281879194,-0.1597315436241611,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.5",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.5",l2_coverage,0.6344519015659955,0.901565995525727,-0.2671140939597315,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.8",joint_coverage,0.5771812080536913,0.6993288590604027,-0.12214765100671132,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.8",l1_coverage,0.8053691275167785,0.9114093959731544,-0.10604026845637593,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.8",l2_coverage,0.8120805369127517,0.901565995525727,-0.0894854586129753,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.85",joint_coverage,0.6657718120805369,0.7387024608501118,-0.07293064876957489,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.85",l1_coverage,0.8492170022371365,0.9114093959731544,-0.062192393736017926,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.85",l2_coverage,0.8612975391498882,0.901565995525727,-0.04026845637583887,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.95",joint_coverage,0.8850111856823266,0.8098434004474273,0.07516778523489931,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.95",l1_coverage,0.9592841163310962,0.9114093959731544,0.047874720357941825,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.95",l2_coverage,0.9507829977628636,0.901565995525727,0.04921700223713654,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.99",joint_coverage,0.978523489932886,0.836241610738255,0.14228187919463098,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.99",l1_coverage,0.996868008948546,0.9114093959731544,0.08545861297539159,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.99",l2_coverage,0.985682326621924,0.901565995525727,0.08411633109619698,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.9666666666666668",joint_coverage,0.9212527964205816,0.8192393736017897,0.10201342281879189,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.9666666666666668",l1_coverage,0.9682326621923938,0.9114093959731544,0.05682326621923939,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=A_union_SC, level=0.9666666666666668",l2_coverage,0.9727069351230424,0.901565995525727,0.07114093959731538,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.5",joint_coverage,0.276510067114094,0.4272930648769575,-0.15078299776286352,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.5",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.5",l2_coverage,0.647427293064877,0.8997762863534675,-0.2523489932885905,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.8",joint_coverage,0.5633109619686801,0.6912751677852349,-0.12796420581655477,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.8",l1_coverage,0.8053691275167785,0.9114093959731544,-0.10604026845637593,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.8",l2_coverage,0.8017897091722596,0.8997762863534675,-0.09798657718120796,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.85",joint_coverage,0.6550335570469799,0.7257270693512304,-0.07069351230425058,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.85",l1_coverage,0.8492170022371365,0.9114093959731544,-0.062192393736017926,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.85",l2_coverage,0.8617449664429531,0.8997762863534675,-0.03803131991051445,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.95",joint_coverage,0.8859060402684564,0.7959731543624161,0.08993288590604032,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.95",l1_coverage,0.9592841163310962,0.9114093959731544,0.047874720357941825,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.95",l2_coverage,0.9548098434004474,0.8997762863534675,0.055033557046979875,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.99",joint_coverage,0.9843400447427292,0.8174496644295302,0.16689038031319903,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.99",l1_coverage,0.996868008948546,0.9114093959731544,0.08545861297539159,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.99",l2_coverage,0.9910514541387024,0.8997762863534675,0.09127516778523492,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.9666666666666668",joint_coverage,0.9118568232662192,0.8031319910514542,0.10872483221476503,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.9666666666666668",l1_coverage,0.9682326621923938,0.9114093959731544,0.05682326621923939,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=B_union_SC, level=0.9666666666666668",l2_coverage,0.9655480984340044,0.8997762863534675,0.06577181208053684,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.5",joint_coverage,0.2639821029082774,0.4201342281879194,-0.156152125279642,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.5",l1_coverage,0.7615212527964206,0.9114093959731544,-0.14988814317673382,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.5",l2_coverage,0.6344519015659955,0.901565995525727,-0.2671140939597315,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.8",joint_coverage,0.5865771812080537,0.7082774049217002,-0.12170022371364653,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.8",l1_coverage,0.8053691275167785,0.9114093959731544,-0.10604026845637593,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.8",l2_coverage,0.8120805369127517,0.901565995525727,-0.0894854586129753,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.85",joint_coverage,0.6805369127516778,0.7503355704697987,-0.06979865771812088,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.85",l1_coverage,0.8492170022371365,0.9114093959731544,-0.062192393736017926,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.85",l2_coverage,0.8612975391498882,0.901565995525727,-0.04026845637583887,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.95",joint_coverage,0.9011185682326622,0.8250559284116331,0.07606263982102912,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.95",l1_coverage,0.9592841163310962,0.9114093959731544,0.047874720357941825,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.95",l2_coverage,0.9507829977628636,0.901565995525727,0.04921700223713654,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.99",joint_coverage,0.9812080536912752,0.8380313199105145,0.14317673378076068,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.99",l1_coverage,0.996868008948546,0.9114093959731544,0.08545861297539159,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.99",l2_coverage,0.985682326621924,0.901565995525727,0.08411633109619698,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.9666666666666668",joint_coverage,0.9333333333333332,0.8295302013422818,0.1038031319910514,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.9666666666666668",l1_coverage,0.9682326621923938,0.9114093959731544,0.05682326621923939,corrected,Score the envelope with the label sets from the same nominal level.
+staged intervals,"seed=44, mode=C_union_AC, level=0.9666666666666668",l2_coverage,0.9727069351230424,0.901565995525727,0.07114093959731538,corrected,Score the envelope with the label sets from the same nominal level.
+Kendall threshold,all 153 pairs,share_pairs_tau_ge_0_8,0.6405228758169934,0.23529411764705882,0.4052287581699346,corrected,Include floating-point values mathematically equal to 0.8.
