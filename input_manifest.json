@@ -1719,6 +1719,11 @@
     "sha256": "fa52d45f18d254c7b44725418633f65c79c41fc7d5988341ae49a8231d399594"
   },
   {
+    "file": "29_oktober_2026_full/data/cleaning_report_full.json",
+    "bytes": 1755,
+    "sha256": "e3aa4710ee539220baeb8c2f5bd9b52818951beeca0b5d03d9cc0b2e840b965b"
+  },
+  {
     "file": "2_november_2026/data/labels.csv",
     "bytes": 1746532,
     "sha256": "ab0d24e6c495bc654856bab63447dda914edffe12d449cd73d48576f58490101"
@@ -2964,6 +2969,95 @@
           2235
         ],
         "dtype": "<U13"
+      }
+    ]
+  },
+  {
+    "file": "29_oktober_2026_full/preds/seed42/cnn_baseline.npz",
+    "bytes": 179544,
+    "sha256": "fcb613590b44b7f5de4a7123356f3e3ea5caf04dcf8b2f8ecd21651167bfe06e",
+    "array_count": 3,
+    "arrays": [
+      {
+        "key": "p_ca",
+        "shape": [
+          5,
+          2234
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "p_te",
+        "shape": [
+          5,
+          2235
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "seeds",
+        "shape": [
+          5
+        ],
+        "dtype": "int64"
+      }
+    ]
+  },
+  {
+    "file": "29_oktober_2026_full/preds/seed42/cnn_small_conv.npz",
+    "bytes": 108024,
+    "sha256": "349d27eb1dd93b52cc568383849c6e1d5ddafbdd1df5add16b6ddee51ccab5c8",
+    "array_count": 3,
+    "arrays": [
+      {
+        "key": "p_ca",
+        "shape": [
+          3,
+          2234
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "p_te",
+        "shape": [
+          3,
+          2235
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "seeds",
+        "shape": [
+          3
+        ],
+        "dtype": "int64"
+      }
+    ]
+  },
+  {
+    "file": "29_oktober_2026_full/preds/seed42/lgbm.npz",
+    "bytes": 36506,
+    "sha256": "a18782af54e80f18bab8ab646800185bde4b0591015f4b835bbc673271d27b3e",
+    "array_count": 3,
+    "arrays": [
+      {
+        "key": "p_ca",
+        "shape": [
+          2234
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "p_te",
+        "shape": [
+          2235
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "kind",
+        "shape": [],
+        "dtype": "<U3"
       }
     ]
   },
@@ -7177,6 +7271,95 @@
     ]
   },
   {
+    "file": "29_oktober_2026_full/preds/seed43/cnn_baseline.npz",
+    "bytes": 179544,
+    "sha256": "a246bfbdf3380b587240c722c93e642d8cb20d2a27d9cbf3a18b9f7375570d42",
+    "array_count": 3,
+    "arrays": [
+      {
+        "key": "p_ca",
+        "shape": [
+          5,
+          2234
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "p_te",
+        "shape": [
+          5,
+          2235
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "seeds",
+        "shape": [
+          5
+        ],
+        "dtype": "int64"
+      }
+    ]
+  },
+  {
+    "file": "29_oktober_2026_full/preds/seed43/cnn_small_conv.npz",
+    "bytes": 108024,
+    "sha256": "e502f4031fa2920762f66873b4c10b8f0843759bea5b62ca578df035c65d98da",
+    "array_count": 3,
+    "arrays": [
+      {
+        "key": "p_ca",
+        "shape": [
+          3,
+          2234
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "p_te",
+        "shape": [
+          3,
+          2235
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "seeds",
+        "shape": [
+          3
+        ],
+        "dtype": "int64"
+      }
+    ]
+  },
+  {
+    "file": "29_oktober_2026_full/preds/seed43/lgbm.npz",
+    "bytes": 36506,
+    "sha256": "71692dc38c673e4dfefec346501f4fcc05fc38ae8455765438f9c34908b95ddf",
+    "array_count": 3,
+    "arrays": [
+      {
+        "key": "p_ca",
+        "shape": [
+          2234
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "p_te",
+        "shape": [
+          2235
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "kind",
+        "shape": [],
+        "dtype": "<U3"
+      }
+    ]
+  },
+  {
     "file": "29_oktober_2026_full/split/split_seed43.csv",
     "bytes": 1049178,
     "sha256": "7b9efa703073e557e823f1fc73593126dd501d9c95e43224ee4effe0b334d602"
@@ -11382,6 +11565,95 @@
           2235
         ],
         "dtype": "<U13"
+      }
+    ]
+  },
+  {
+    "file": "29_oktober_2026_full/preds/seed44/cnn_baseline.npz",
+    "bytes": 179544,
+    "sha256": "45049d662dfd33e3a1758befa8e8a2054925fa0f902c2a5f1c548c298fce626f",
+    "array_count": 3,
+    "arrays": [
+      {
+        "key": "p_ca",
+        "shape": [
+          5,
+          2234
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "p_te",
+        "shape": [
+          5,
+          2235
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "seeds",
+        "shape": [
+          5
+        ],
+        "dtype": "int64"
+      }
+    ]
+  },
+  {
+    "file": "29_oktober_2026_full/preds/seed44/cnn_small_conv.npz",
+    "bytes": 108024,
+    "sha256": "962a69cc6eb9e888feb481f44da1754d3325f78ec076053b4a3bb4cf6919af80",
+    "array_count": 3,
+    "arrays": [
+      {
+        "key": "p_ca",
+        "shape": [
+          3,
+          2234
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "p_te",
+        "shape": [
+          3,
+          2235
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "seeds",
+        "shape": [
+          3
+        ],
+        "dtype": "int64"
+      }
+    ]
+  },
+  {
+    "file": "29_oktober_2026_full/preds/seed44/lgbm.npz",
+    "bytes": 36506,
+    "sha256": "012d4d200e8ba06ed050783f627d9d033884fc8bc2645d7b70cbb6acaba72ea6",
+    "array_count": 3,
+    "arrays": [
+      {
+        "key": "p_ca",
+        "shape": [
+          2234
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "p_te",
+        "shape": [
+          2235
+        ],
+        "dtype": "float64"
+      },
+      {
+        "key": "kind",
+        "shape": [],
+        "dtype": "<U3"
       }
     ]
   },

@@ -1,0 +1,34 @@
+{
+  "release": {
+    "documents": 22630,
+    "facts_text_earlier_docket": 581,
+    "facts_text_either": 865,
+    "facts_text_keyword": 510,
+    "facts_text_other_docket": 134,
+    "full_text_earlier_docket": 1852,
+    "full_text_either": 2615,
+    "full_text_keyword": 1475,
+    "full_text_other_docket": 416,
+    "point_text_earlier_docket": 1727,
+    "point_text_either": 2451,
+    "point_text_keyword": 1394,
+    "point_text_other_docket": 231,
+    "unreadable_case_year": 81
+  },
+  "analysis": {
+    "documents": 22343,
+    "facts_text_earlier_docket": 580,
+    "facts_text_either": 863,
+    "facts_text_keyword": 509,
+    "facts_text_other_docket": 134,
+    "full_text_earlier_docket": 1840,
+    "full_text_either": 2596,
+    "full_text_keyword": 1465,
+    "full_text_other_docket": 412,
+    "point_text_earlier_docket": 1724,
+    "point_text_either": 2446,
+    "point_text_keyword": 1391,
+    "point_text_other_docket": 231,
+    "unreadable_case_year": 69
+  }
+}

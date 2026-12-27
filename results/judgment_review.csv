@@ -1,0 +1,21 @@
+rank,recorded_days,principal_months,substitute_months,category,notes,words
+1,8000,life,,Life sentence coded as 8000 days,"Life imprisonment. The 8,000-day code is a proxy.",9511
+2,90,,3,"Substitute match, principal unclear",The operative text contains the words for fourteen and years out of order. The demand is 17 years.,15572
+3,180,,6,"Substitute match, principal unit omitted",The operative text gives ten in figures and words but omits the unit before the fine.,8208
+4,7200,240,,Fixed term matches,,14845
+5,30,96,1,"Substitute match, longer principal",Two counts and two defendants. Each receives eight years.,16020
+6,5400,180,3,Fixed term matches,,5073
+7,6480,216,5,Fixed term matches,,17438
+8,3600,120,6,Fixed term matches,Banking and forgery counts share one 10-year term.,57161
+9,90,120,3,"Substitute match, longer principal",,12598
+10,6120,204,6,Fixed term matches,"Repeated conduct, one 17-year term.",11411
+11,2880,96,,Fixed term matches,,4064
+12,4320,144,6,Fixed term matches,The prosecution requested 15 years. The 12-year ruling begins inside the facts section.,7016
+13,120,84,4,"Substitute match, longer principal",,20657
+14,4860,162,,Fixed term matches,Thirteen years and six months.,4717
+15,6480,216,2,Fixed term matches,,8221
+16,6120,204,12,Fixed term matches,,6578
+17,4680,156,6,Fixed term matches,,5992
+18,0,0,,Acquittal with release,Acquittal on both counts and order for immediate release. The archive labels the outcome lepas.,9563
+19,90,,3,"Substitute match, principal unclear",The operative passage omits a readable main term. The demands are separate from the ruling.,12032
+20,3600,120,3,Fixed term matches,,3587

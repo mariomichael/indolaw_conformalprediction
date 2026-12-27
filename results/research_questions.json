@@ -1,0 +1,14 @@
+[
+  [
+    "1",
+    "How wide must intervals be for fixed point predictions to approach nominal coverage, and where does 90\\% coverage fall short by recorded K4 group?"
+  ],
+  [
+    "2",
+    "Which of five conformal methods most consistently minimizes WIS across six point models and three splits?"
+  ],
+  [
+    "3",
+    "How do predicted labels change WIS and 90\\% width when the direct estimate already uses recorded charge and article features?"
+  ]
+]

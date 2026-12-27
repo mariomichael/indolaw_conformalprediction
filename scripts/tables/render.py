@@ -4,7 +4,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from common import DATA_DIR, GROUP_LABELS, METHOD_LABELS, MODEL_LABELS, SEEDS
+from common import DATA_DIR, GROUP_LABELS, METHOD_LABELS, MODEL_LABELS, SEEDS, TABLE_DIR
 from tables.formatting import booktabs, percent as pct
 from tables.point import make as point_table
 
@@ -49,10 +49,10 @@ def reference_tables():
     for m in METHODS:
         r, c = head.loc[m], calibration.loc[m]
         rows.append([method(m), sd(r.coverage_90*100, r.coverage_90_sd*100, 2),
-                     sd(r.width_90, r.width_90_sd, 2), sd(r.wis, r.wis_sd),
+                     sd(r.width_90, r.width_90_sd, 2), sd(r.wis, r.wis_sd, 4),
                      cov(c.mean_abs_coverage_error), cov(c.max_abs_coverage_error)])
     booktabs("tab_cp_headline", "lrrrrr",
-             ["Method", r"Coverage (\%)", "Width (yr)", "WIS", "ECE (pp)", "MCE (pp)"], rows)
+             ["Method", r"Coverage (\%)", "Width (yr)", "WIS", "Mean gap (pp)", "Max. gap (pp)"], rows)
     all_levels = read("interval_metrics_all_levels")
     levels = sorted(all_levels.level.unique())
     mean = all_levels.groupby(["method", "level"])[["coverage", "width"]].mean()
@@ -71,21 +71,19 @@ def reference_tables():
     booktabs("tab_group_coverage", "llrrrr",
              ["Recorded K4", "Method", r"Covered (\%)", r"Below (\%)", r"Above (\%)", "Width (yr)"], [
         [GROUP_LABELS[group].capitalize(), method(m), cov(means.loc[(group, m), "coverage"]),
-         pct(means.loc[(group, m), "below"]), pct(means.loc[(group, m), "above"]),
+         cov(means.loc[(group, m), "below"]), cov(means.loc[(group, m), "above"]),
          f"{means.loc[(group, m), 'width']:.2f}"]
         for group in GROUP_LABELS for m in ("SC", "MSC", "MSCN", "MSC-true")
     ])
-    tails = read("reference_tail").groupby(["method", "error_quantile"]).agg(
-        coverage=("coverage", "mean"), p_max=("p_below_90", "max"))
-    booktabs("tab_ch4_tail", "lrrrr",
-             ["Method", r"Top tenth (\%)", "Max. $p$", r"Top 5\% covered (\%)", "Max. $p$"], [
-        [method(m), pct(tails.loc[(m,.90), "coverage"]), f"{tails.loc[(m,.90), 'p_max']:.2g}",
-         pct(tails.loc[(m,.95), "coverage"]), f"{tails.loc[(m,.95), 'p_max']:.2g}"]
+    tails = read("reference_tail").groupby(["method", "error_quantile"]).coverage.mean()
+    booktabs("tab_ch4_tail", "lrr",
+             ["Method", r"Top tenth covered (\%)", r"Top 5\% covered (\%)"], [
+        [method(m), pct(tails.loc[(m,.90)]), pct(tails.loc[(m,.95)])]
         for m in METHODS
     ])
     utility = read("reference_utility").groupby("method").mean(numeric_only=True)
     booktabs("tab_ch4_utility", "lrrr",
-             ["Method", r"Narrow (\%)", r"Covered among narrow (\%)", r"Both (\%)"], [
+             ["Method", r"Narrow (\%)", r"Coverage if narrow (\%)", r"Both (\%)"], [
         [method(m), *[pct(utility.loc[m, col]) if pd.notna(utility.loc[m, col]) else "--"
                       for col in ("share_width_le_3", "coverage_given_width_le_3", "usable_rate_le_3")]]
         for m in METHODS
@@ -126,6 +124,9 @@ def cascade_tables():
     avg = intervals.groupby(["mode", "level"]).mean(numeric_only=True)
     rows = []
     for mode, (name, key) in MAIN.items():
+        # CF-C is supplementary in the English thesis. Its results remain in Appendix D.
+        if name == "CF-C":
+            continue
         p, r = mean_point.loc[key], avg.loc[(mode, .9)]
         rows.append([name, f"{p.mae:.3f}", f"{p.rmse:.3f}", cov(r.coverage), f"{r.width:.2f}",
                      f"{r.wis:.4f}", "--" if name=="CF-FLAT" else cov(r.joint_coverage)])
@@ -215,32 +216,53 @@ def hypotheses_table():
             and af.width > au.width and bf.width > bu.width
             and point.loc["flat", "mae"] < point.loc[["A_article", "B_punishment"], "mae"].min()):
         raise ValueError("The data no longer support the recorded hypothesis assessments.")
-    booktabs("tab_ch4_hypotheses", r"@{}lp{.48\linewidth}X@{}",
-             ["Hypothesis", "Evidence across splits", "Assessment"], [
-        ["H3a", f"CF-A and CF-B have WIS {a.wis:.4f} and {b.wis:.4f} vs {flat.wis:.4f}. "
-         f"CF-C has WIS {c.wis:.4f} and gives up coverage.",
+    booktabs("tab_ch4_hypotheses", r"@{}>{\raggedright\arraybackslash}p{.19\linewidth}>{\raggedright\arraybackslash}p{.42\linewidth}Y@{}",
+             ["Claim or diagnostic", "Evidence across splits", "Assessment"], [
+        ["Primary: interval efficiency", f"CF-A and CF-B have WIS {a.wis:.4f} and {b.wis:.4f} vs {flat.wis:.4f}.",
          "Unsupported under the preference rule."],
-        ["H3b", f"L2 accuracy is {cov(stage.article_top1_acc)}\\% for articles and "
+        ["Primary: joint coverage below target", f"Joint coverage is {cov(a.joint_coverage)}\\% for the article "
+         f"path and {cov(b.joint_coverage)}\\% for the length-class path, below the {cov(stage.l1_top1_acc)}\\% "
+         "mean charge-accuracy ceiling.", "Supported. Joint coverage is bounded by label accuracy."],
+        ["Primary: no consistent point gain", f"Mean MAE is {point.loc['flat','mae']:.3f} years for CF-FLAT, "
+         f"{point.loc['A_article','mae']:.3f} for CF-A and {point.loc['B_punishment','mae']:.3f} for CF-B.",
+         "Supported. The small CF-B gain on seed 44 is inconclusive."],
+        ["Supplementary: label difficulty", f"L2 accuracy is {cov(stage.article_top1_acc)}\\% for articles and "
          f"{cov(stage.k4_top1_acc)}\\% for K4. The sets average {stage.article_size_90:.2f} and "
          f"{stage.k4_size_90:.2f} labels.", "Supported on average. Accuracy reverses in one split."],
-        ["H3c", f"Single-label joint coverage ranges from {cov(c.joint_coverage)}\\% to "
-         f"{cov(b.joint_coverage)}\\%.", "Supported."],
-        ["H3d", f"Ordinary length coverage is {cov(au.coverage)}\\% and {cov(bu.coverage)}\\%. "
+        ["Supplementary: label-set coverage and width", f"Ordinary length coverage is {cov(au.coverage)}\\% and {cov(bu.coverage)}\\%. "
          f"Stricter joint coverage is {cov(ax.joint_coverage)}\\% and {cov(bx.joint_coverage)}\\% at "
          f"{ax.width:.2f} and {bx.width:.2f} years. Routing adds "
          f"{af.width-au.width:.2f} and {bf.width-bu.width:.2f} years vs the ordinary envelopes.",
          "Supported for ordinary length coverage, mean stricter joint coverage and routing width. "
          "One or more splits miss the stricter joint target."],
-        ["H3e", f"Mean MAE is {point.loc['flat','mae']:.3f} years for CF-FLAT, "
-         f"{point.loc['A_article','mae']:.3f} for CF-A and {point.loc['B_punishment','mae']:.3f} for CF-B.",
-         "Supported across splits. The tiny CF-B gain on seed 44 is inconclusive."],
     ], wide=True)
 
 
-def paired_table():
+def primary_group_gaps_table():
+    groups = read("cascade_group_screens").set_index(["stratum", "screen", "mode"]).sort_index()
+    rows = []
+    for stratum, screen, label in (("charge", 30, "Charge family"),
+                                   ("article", 30, "Mapped article"),
+                                   ("severity", 0, "Recorded length class")):
+        data = groups.loc[(stratum, screen)]
+        rows.append([label, *(cov(data.loc[mode, "mean_abs_gap"])
+                               for mode in ("CF-FLAT", "CF-A", "CF-B"))])
+    booktabs("tab_rq3_primary_gaps", "lrrr", ["Recorded group", "Direct", "Article path", "Length-class path"], rows)
+
+
+def paired_table(source=DATA_DIR, output=TABLE_DIR, baseline=False):
+    def load(stem):
+        return pd.read_csv(source / f"{stem}.csv")
+
+    primary = [("MSCN - SC", "WIS"), ("MSCN - Gauss", "WIS")]
+    if not baseline:
+        primary = [primary[0], ("MSCN - SC", "coverage_90"),
+                   primary[1], ("MSCN - Gauss", "width_90")]
     sources = [
-        (read("bootstrap_primary_by_seed"), [("MSCN - SC","WIS"),("MSCN - Gauss","WIS")]),
-        (read("cascade_compare_bootstrap_by_seed"),
+        (load("bootstrap_primary_by_seed"), primary),
+        (load("bootstrap_mscn_nsc_by_seed"),
+         [("MSCN - NSC","WIS"), ("MSCN - NSC","width_90"), ("MSCN - NSC","coverage_90")]),
+        (load("cascade_compare_bootstrap_by_seed"),
          [(c, "WIS") for c in ("A - flat","B - flat","A - B","C - A","C - B","C - flat")] +
          [("C - A","width_90"),("C - A","coverage_90"),("B_union - A_union","width_90")]),
     ]
@@ -250,14 +272,16 @@ def paired_table():
     for frame, pairs in sources:
         for comp, metric in pairs:
             values = frame[(frame.comparison == comp) & (frame.metric == metric)].set_index("seed")
-            if len(values) != len(SEEDS):
-                continue
+            if not values.index.is_unique or set(values.index) != set(SEEDS):
+                raise ValueError(f"Incomplete paired comparison: {comp}, {metric}")
             scale = 100 if metric == "coverage_90" else 1
             name = " -- ".join(names.get(x, x) for x in comp.split(" - "))
-            rows.append([name, metric_names[metric], f"{scale*values.mean_diff.mean():+.3f}",
-                         *[f"[{scale*values.loc[s,'ci_lo']:+.3f}, {scale*values.loc[s,'ci_hi']:+.3f}]"
+            digits = 3 if baseline or metric != "WIS" else 5
+            rows.append([name, metric_names[metric], f"{scale*values.mean_diff.mean():+.{digits}f}",
+                         *[f"[{scale*values.loc[s,'ci_lo']:+.{digits}f}, {scale*values.loc[s,'ci_hi']:+.{digits}f}]"
                            for s in SEEDS]])
-    booktabs("tab_ch4_paired", "@{}llrrrr@{}", ["Contrast","Measure","Mean", *map(str, SEEDS)], rows)
+    booktabs("tab_ch4_paired", "@{}llrrrr@{}", ["Contrast","Measure","Mean", *map(str, SEEDS)], rows,
+             output=output)
 
 
 if __name__ == "__main__":
@@ -265,4 +289,5 @@ if __name__ == "__main__":
     ranking_tables()
     cascade_tables()
     paired_table()
+    primary_group_gaps_table()
     hypotheses_table()

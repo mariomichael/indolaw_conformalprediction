@@ -13,11 +13,14 @@ def input_files():
     yield ARCHIVE["reference_intervals"]
     yield ARCHIVE["reference_metrics"]
     yield ARCHIVE["budget_summary"]
+    yield ARCHIVE["cleaning_report"]
     yield ARCHIVE["charge_labels"]
     yield ARCHIVE["article_labels"]
     for seed in SEEDS:
         yield ARCHIVE["model_panel"] / f"intervals_seed{seed}.npz"
         yield ARCHIVE["outer_labels"] / f"seed{seed}" / "labels.npz"
+        for model in ("cnn_baseline", "cnn_small_conv", "lgbm"):
+            yield ARCHIVE["outer_labels"] / f"seed{seed}" / f"{model}.npz"
         yield ARCHIVE["outer_splits"] / f"split_seed{seed}.csv"
         yield ARCHIVE["stage_probabilities"] / f"stage_probs_seed{seed}.npz"
         yield ARCHIVE["article_probabilities"] / f"s2_lr_s{seed}.npz"

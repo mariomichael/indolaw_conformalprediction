@@ -1,31 +1,32 @@
 Thesis item,Generator,Output relative to --out,Idea
 Table 4.1,scripts/tables/point.py,thesis/tables/tab_point_error.tex,Point errors and the upper error tail
-Table 4.2,scripts/tables/render.py,thesis/tables/tab_cp_headline.tex,Coverage, width and scores for the same point estimates
-Table 4.3,scripts/tables/render.py,thesis/tables/tab_rq2_rank.tex,Mean ranks, wins and interval comparisons
-Table 4.4,scripts/tables/render.py,thesis/tables/tab_cascade_compare.tex,Direct and staged coverage, width, score and point error
-Table 4.5,scripts/tables/render.py,thesis/tables/tab_cascade_sets_compare.tex,Joint coverage and width as label uncertainty propagates
-Table 4.6,scripts/tables/render.py,thesis/tables/tab_cascade_stage.tex,Early label accuracy, set size and fitting support
-Table 4.7,scripts/tables/render.py,thesis/tables/tab_cascade_examples.tex,Four anonymous examples with different L2 errors
-Table 4.8,scripts/tables/render.py,thesis/tables/tab_ch4_hypotheses.tex,Evidence and verdict for each staged hypothesis
+Table 4.2,scripts/tables/render.py,thesis/tables/tab_cp_headline.tex,"Coverage, width and scores for the same point estimates"
+Table 4.5,scripts/tables/render.py,thesis/tables/tab_rq2_rank.tex,"Mean ranks, wins and interval comparisons"
+Table 4.6,scripts/tables/render.py,thesis/tables/tab_cascade_compare.tex,"Direct and staged coverage, width, score and point error"
+Table D.27,scripts/tables/render.py,thesis/tables/tab_cascade_sets_compare.tex,Joint coverage and width as label uncertainty propagates
+Table 4.9,scripts/tables/render.py,thesis/tables/tab_cascade_stage.tex,"Early label accuracy, set size and fitting support"
+Table 4.10,scripts/tables/render.py,thesis/tables/tab_cascade_examples.tex,Four anonymous examples with different L2 errors
+Table 4.7,scripts/tables/render.py,thesis/tables/tab_rq3_primary_gaps.tex,Mean absolute group coverage gaps for the primary paths
+Table 4.8,scripts/tables/render.py,thesis/tables/tab_ch4_hypotheses.tex,Primary and supplementary hypothesis evidence and verdicts
 Figure 4.1,scripts/figures/point.py,visualization/fig01_point_error.pdf,The fraction of cases above each absolute error threshold
 Figure 4.2,scripts/figures/render.py,visualization/fig02_coverage_vs_nominal.pdf,Coverage changes as the nominal target increases
 Figure 4.3,scripts/figures/render.py,visualization/fig03_width_wis.pdf,Width and six-level WIS are distinct comparisons
 Figure 4.4,scripts/figures/render.py,visualization/fig_round2_miss_direction.pdf,Which interval endpoint misses each recorded group
-Figure 4.5,scripts/figures/render.py,visualization/fig09_cascade_point.pdf,Split ranges and means of MAE and RMSE
-Figure 4.6,scripts/figures/render.py,visualization/fig10_cascade_mscn.pdf,Coverage and width vary together across splits
-Figure 4.7,scripts/figures/render.py,visualization/fig11_cascade_stage.pdf,Top labels, set coverage and the number of candidate labels
-Figure 4.8,scripts/figures/render.py,visualization/fig12_cascade_joint.pdf,The width paid as joint coverage rises
+Figure 4.6,scripts/figures/render.py,visualization/fig09_cascade_point.pdf,Split ranges and means of MAE and RMSE
+Figure 4.7,scripts/figures/render.py,visualization/fig10_cascade_mscn.pdf,Coverage and width vary together across splits
+Figure 4.8,scripts/figures/render.py,visualization/fig11_cascade_stage.pdf,"Top labels, set coverage and the number of candidate labels"
+Figure D.1,scripts/figures/render.py,visualization/fig12_cascade_joint.pdf,The width paid as joint coverage rises
 Table D.1,scripts/tables/render.py,thesis/tables/tab_appendix_rq2_full.tex,Model-specific method results behind the overall ranking
 Table D.2,scripts/tables/render.py,thesis/tables/tab_appendix_perseed.tex,Split-level direct and staged performance
 Table D.3,scripts/tables/render.py,thesis/tables/tab_appendix_stage.tex,Split-level early accuracy and fitted cell counts
 Table D.4,scripts/tables/render.py,thesis/tables/tab_levels.tex,Coverage and width at each of six targets
-Table D.5,scripts/tables/render.py,thesis/tables/tab_group_coverage.tex,Coverage, width and both directions of misses by recorded K4
+Table D.5,scripts/tables/render.py,thesis/tables/tab_group_coverage.tex,"Coverage, width and both directions of misses by recorded K4"
 Table D.6,scripts/tables/render.py,thesis/tables/tab_budget.tex,Signed changes in both archived budget comparisons
 Table D.7,scripts/tables/render.py,thesis/tables/tab_ch4_six_points.tex,Point accuracy of the six models in the ranking panel
 Table D.8,scripts/tables/render.py,thesis/tables/tab_ch4_wilson.tex,Wilson intervals for overall 90% coverage by seed
-Table D.9,scripts/tables/render.py,thesis/tables/tab_ch4_tail.tex,Measured coverage and exact tests in two error-tail subsets
+Table D.9,scripts/tables/render.py,thesis/tables/tab_ch4_tail.tex,Descriptive coverage in two error-tail subsets
 Table D.10,scripts/tables/render.py,thesis/tables/tab_ch4_utility.tex,Shares at or below three years and coverage within that subset
-Table D.11,scripts/tables/render.py,thesis/tables/tab_ch4_paired.tex,Uncertainty for paired differences within each seed
+Table D.11,scripts/tables/render.py,thesis/tables/tab_ch4_paired.tex,Paired differences including CP-MSCN coverage versus CP-SC and width versus BL-GAUSS
 Table D.12,scripts/tables/render.py,thesis/tables/tab_ch4_group_screens.tex,Minimum group coverage at three support screens
 Table D.13,scripts/tables/render.py,thesis/tables/tab_ch4_group_screens_c.tex,Group sensitivity for article-conditional calibration
 Figure E.1,scripts/figures/render.py,visualization/fig04_rank_heatmap.pdf,Rank swaps across the 18 model and split combinations
@@ -33,3 +34,57 @@ Figure E.2,scripts/figures/render.py,visualization/fig05_group_coverage.pdf,Reco
 Figure E.3,scripts/figures/render.py,visualization/fig06_error_decile.pdf,Coverage through successive absolute error deciles
 Figure E.4,scripts/figures/render.py,visualization/fig07_example_intervals.pdf,Interval endpoints on two verified documents
 Figure E.5,scripts/figures/render.py,visualization/fig08_budget_sensitivity.pdf,Joint movement of observed coverage and width as budget changes
+Table 4.4,scripts/evaluation/additional.py; scripts/tables/v3_summary.py,thesis/tables/tab_revision_baselines.tex,"Matched demand calibration, cases without demand and the two lookup baselines"
+Table D.14,scripts/tables/revision.py,thesis/tables/tab_utility_splits.tex,Three usefulness measures by split and their sample standard deviations
+Table D.15,scripts/tables/revision.py,thesis/tables/tab_positive_headline.tex,Reference intervals rescored on positive recorded outcomes
+Table D.16,scripts/tables/revision.py,thesis/tables/tab_positive_groups.tex,Group coverage width and misses after zero-duration records are omitted
+Table D.17,scripts/tables/revision.py,thesis/tables/tab_zero_misses.tex,Zero records among very-light cases below the interval
+Table D.18,scripts/tables/revision.py,thesis/tables/tab_duration_audit.tex,Counts of matching durations in the four text inputs
+Table D.19,scripts/tables/revision.py,thesis/tables/tab_demand_splits.tex,Eligible counts and slope of the fitted demand baseline
+Table E.1,scripts/tables/revision.py,thesis/tables/tab_width_deciles.tex,Coverage grouped by interval width
+Chapter 4 new numerical checks,scripts/evaluation/revision_checks.py,data/positive_test_intervals.csv; data/positive_test_groups.csv; data/tail_miss_counts.csv; data/weakest_direct_charge.csv; data/bootstrap_mscn_nsc_by_seed.csv; data/coverage_by_width_decile.csv,Checks and paired estimates from frozen predictions
+Chapter 4 source audits and baselines,scripts/evaluation/revision_checks.py; scripts/data/duration_audit.py,data/duration_text_audit.csv; data/revision_baselines.csv; data/zero_verdict_metadata.csv,Source annotations and two simple baselines
+Indonesian revision tables,scripts/tables/indonesian.py,thesis/tables_id/ (see code README for direct export),Localized headers and terms with the same numeric values
+Table 1.1 (search evidence),scripts/data/case_search.py,case_pairs.csv; case_candidates.csv,Search shortlist; manually read full selected judgments before writing case comparison
+Section 1.1 period,scripts/data/case_search.py,corpus_period.json,Audit case-number and closing-date years in the cleaned corpus
+Sections 1.1 and 3.2 legal mapping,scripts/data/article_mapping.py,results/article_mapping.csv,Manually verified official legal mapping; script checks required manuscript citations
+Figure 1.1,scripts/figures/chapters.py,visualization/fig_ch1_article_distributions.pdf,Historical and current theft article labels; verified cumulative distributions
+Figure 1.2,scripts/figures/chapters.py,visualization/fig_ch1_point_error_tail.pdf,Reference blend error tail on a unitless multiple-of-split-mean-absolute-error scale
+Figure 3.1,scripts/figures/flowcharts.py,visualization/sv_journey.pdf,Data journey
+Figure 3.2,scripts/figures/flowcharts.py,visualization/sv_overview.pdf,Research comparisons
+Figure 3.3,scripts/figures/chapters.py,visualization/fig_ch3_cleaning.pdf,Verified cleaning counts
+Figure 3.4,scripts/data/corpus_eda.py,visualization/fig_ch3_duration.pdf,Recorded durations on linear and logarithmic scales
+Figure 3.5,scripts/figures/chapters.py,visualization/fig_ch3_labels_and_support.pdf,Label frequencies and calibration support
+Figure 3.6,scripts/figures/flowcharts.py,visualization/sv_partitions.pdf,Partitions
+Figure 3.7,scripts/figures/flowcharts.py,visualization/sv_point_interval.pdf,Point and interval procedure
+Figure 3.8,scripts/figures/chapters.py,visualization/fig_ch3_case_intervals.pdf,Stored bounds of the running decision
+Figure 3.10,scripts/figures/flowcharts.py,visualization/sv_cascade.pdf,Direct and staged prediction procedures
+Figure 3.11,scripts/figures/flowcharts.py,visualization/sv_rq1.pdf,RQ1 procedure
+Figure 3.12,scripts/figures/flowcharts.py,visualization/sv_rq2.pdf,RQ2 procedure
+Figure 3.13,scripts/figures/flowcharts.py,visualization/sv_rq3.pdf,RQ3 procedure
+Figure 4.5,scripts/figures/render.py,visualization/fig_rev3_usefulness.pdf,Coverage screen and share of narrow-and-covered intervals
+Table 5.1,scripts/tables/chapter5.py,thesis/tables/tab_ch5_hypotheses.tex,Descriptive hypotheses and assessments
+Figure 1.3,scripts/figures/chapters.py,visualization/fig_point_mae_example.pdf,Hypothetical point estimates and conformal interval with recorded-length guide
+Section 3.7.4,scripts/data/decision_references.py,decision_references.json,Corpus reference-screen counts by text scope
+Table D.24,scripts/tables/v3_summary.py,thesis/tables/tab_temporal.tex,Later cases with original and earlier calibration
+Table D.26,scripts/tables/v3_summary.py,thesis/tables/tab_miss_review.tex,Direction of the 20 extreme misses
+Table D.28,scripts/tables/v3_summary.py,thesis/tables/tab_crossings.tex,K4 threshold crossing by split
+V3 checks,scripts/evaluation/v3_checks.py,data/v3_*.csv,"Archived endpoints, matching subsets, life codes and width thresholds"
+Table 4.3,scripts/tables/v3_summary.py,thesis/tables/tab_duration_subsets.tex,Duration matches
+Table D.20,scripts/tables/v3_summary.py,thesis/tables/tab_recal.tex,Positive-only recalibration
+Table D.21,scripts/tables/v3_summary.py,thesis/tables/tab_recal_groups.tex,Positive-only recalibration by recorded K4
+Table D.22,scripts/tables/v3_summary.py,thesis/tables/tab_checks_splits.tex,Split-specific checks
+Table D.23,scripts/tables/v3_summary.py,thesis/tables/tab_redraw.tex,Calibration redraws
+Table D.25,scripts/tables/v3_summary.py,thesis/tables/tab_ridge.tex,PM-RIDGE comparison
+Tables D.29 and D.31,scripts/evaluation/v4_review.py,results/v4_widths.csv; results/v4_dispersion.csv,Per-split width summaries and paired K4 diagnostics
+Table D.29,scripts/tables/v4_review.py,thesis/tables/tab_v4_widths.tex,Mean widths by seed and split averages of width statistics
+Table D.30,scripts/tables/v4_review.py,thesis/tables/tab_v4_tails.tex,Descriptive two-sided bootstrap tail fractions
+Table D.31,scripts/tables/v4_review.py,thesis/tables/tab_v4_dispersion.tex,Paired changes in predicted and recorded K4 coverage summaries
+Tables 3.2 and 3.3,scripts/data/corpus_eda.py,thesis/tables/tab_ch3_cleaning.tex; thesis/tables/tab_ch3_k4.tex,Archived cleaning steps and K4 group counts
+Appendix 2,scripts/data/corpus_eda.py,thesis/tables/tab_eda_*.tex; thesis/config/round3_eda.tex,Corpus summaries and split overlap
+Tables D.20 to D.22,scripts/evaluation/additional.py,data/checks.csv; data/positive_groups.csv; data/levels.csv,Positive-only recalibration and matched baselines
+Table D.23,scripts/evaluation/recalibrate.py,data/redraw_five.csv,All 300 calibration redraws and five methods
+Table D.24,scripts/evaluation/additional.py; scripts/evaluation/v3_checks.py,data/temporal.csv; data/v3_temporal_reference.csv,Early calibration and the original comparison on identical cases
+Table D.25,scripts/evaluation/recalibrate.py,data/ridge.csv,PM-RIDGE and two staged paths
+Appendix 6,scripts/evaluation/crepes_check.py,data/crepes.csv,Seed-42 endpoint comparison
+Complete replay,run.py; scripts/evaluation/complete.py,data/verified_results.json,Reproduce and compare all evaluation outputs with --complete

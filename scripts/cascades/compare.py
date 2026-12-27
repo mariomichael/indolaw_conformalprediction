@@ -127,7 +127,7 @@ def fastpath_intervals(sets1_cp, sets2_cp, sets1_te, sets2_te,
     The layer-1 and layer-2 sets are calibrated on ``cal_fit`` and applied to
     ``cal_cp``/``test``.  The layer-3 fastpath quantile is calibrated on
     ``cal_cp``.  The cell offsets are fitted on ``cal_fit``.  Scores are
-    normalised by the same linear scale used elsewhere, so the fastpath is
+    normalized by the same linear scale used elsewhere, so the fastpath is
     compared with the union on a common interval scale.
     """
     cells_cp = [[(int(a), int(b)) for a in np.where(sets1_cp[i])[0]

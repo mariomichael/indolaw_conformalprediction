@@ -1,6 +1,10 @@
 /.venv/
 /build/
 /archive/
+/frozen-inputs/
+*.zip
+*.tar.gz
+*.pkl
 __pycache__/
 *.py[cod]
 *.npz

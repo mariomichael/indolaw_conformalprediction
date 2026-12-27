@@ -1,0 +1,19 @@
+set,scope,n,match
+All cleaned,riwayat_tuntutan,22343,2901
+All cleaned,fakta,22343,1776
+All cleaned,fakta_hukum,22343,502
+All cleaned,pertimbangan_hukum,22343,1226
+All cleaned,Any of four,22343,5649
+All cleaned,Exact integer followed by days,22343,3
+Positive recorded term,riwayat_tuntutan,21977,2900
+Positive recorded term,fakta,21977,1770
+Positive recorded term,fakta_hukum,21977,502
+Positive recorded term,pertimbangan_hukum,21977,1226
+Positive recorded term,Any of four,21977,5642
+Positive recorded term,Exact integer followed by days,21977,3
+Zero recorded term,riwayat_tuntutan,366,1
+Zero recorded term,fakta,366,6
+Zero recorded term,fakta_hukum,366,0
+Zero recorded term,pertimbangan_hukum,366,0
+Zero recorded term,Any of four,366,7
+Zero recorded term,Exact integer followed by days,366,0
